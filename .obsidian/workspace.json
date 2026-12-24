@@ -11,17 +11,10 @@
             "id": "7cf584d9ac821d48",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1-SOURCES/Commentaries/རྟོག་གེ་འབར་བ། འགྲེལ་བ།.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "རྟོག་གེ་འབར་བ། འགྲེལ་བ།"
+              "title": "New tab"
             }
           }
         ]
@@ -204,17 +197,16 @@
   "active": "7cf584d9ac821d48",
   "lastOpenFiles": [
     "1-SOURCES/Commentaries/རྟོག་གེ་འབར་བ། འགྲེལ་བ།.md",
-    "1-SOURCES/Commentaries/རྟོག་གེ་འབར་བ་འགྲེལ་བ་བོད་02.md",
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
     "0-INBOX/raw-data/Root/བསྟན་འགྱུར D3855 དབུ་མའི་སྙིང་པོའི་ཚིག་ལེའུར་བྱས་པ.docx",
     "0-INBOX/raw-data/Root",
     "0-INBOX/raw-data/untitled folder",
     "0-INBOX/raw-data/commentaries/རྟོག་གེ་འབར་བ་སློབ་དཔོན་ཀྱི་གསུང་ཡིན་མིན་ལ་དཔྱད་པ།_རིས་མེད་དཔེ་མཛོད་ཁང།.pdf",
     "0-INBOX/raw-data/commentaries/བསྟན་འགྱུར D3856 དབུ་མའི་སྙིང་པོའི་འགྲེལ་པ་རྟོག་གེ་འབར་བ.docx",
     "0-INBOX/raw-data/commentaries/E5D29E4E དབུ་མའི་སྙིང་པོའི་འགྲེལ་པ་རྟོག་གེ་འབར་བ།-7.docx",
+    "0-INBOX/raw-data/commentaries/E5D29E4E དབུ་མའི་སྙིང་པོའི་འགྲེལ་པ་རྟོག་གེ་འབར་བ།-6.docx",
+    "0-INBOX/raw-data/commentaries/E5D29E4E དབུ་མའི་སྙིང་པོའི་འགྲེལ་པ་རྟོག་གེ་འབར་བ།-5.docx",
+    "0-INBOX/raw-data/commentaries/E5D29E4E དབུ་མའི་སྙིང་པོའི་འགྲེལ་པ་རྟོག་གེ་འབར་བ།-4.docx",
+    "0-INBOX/raw-data/commentaries/E5D29E4E དབུ་མའི་སྙིང་པོའི་འགྲེལ་པ་རྟོག་གེ་འབར་བ།-2.docx",
     "README.md",
     "gemini-scribe/Prompts/example-expert.md",
     "CLAUDE.md",
@@ -238,6 +230,7 @@
     "4-SYSTEM/Skills/glossary-extract-raw/SKILL.md",
     "4-SYSTEM/Skills/format-commentary/SKILL.md",
     "4-SYSTEM/Skills/format-root-text/SKILL.md",
-    "4-SYSTEM/Skills/epub-to-markdown/SKILL.md"
+    "4-SYSTEM/Skills/epub-to-markdown/SKILL.md",
+    "4-SYSTEM/Skills/create-skill/SKILL.md"
   ]
 }

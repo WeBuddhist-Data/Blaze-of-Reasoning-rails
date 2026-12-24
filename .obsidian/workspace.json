@@ -4,24 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "8896e91e801fbab2",
+        "id": "b85e193e21a028aa",
         "type": "tabs",
         "children": [
           {
-            "id": "d066ca5c15f520a5",
+            "id": "7cf584d9ac821d48",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "README.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "README"
+              "title": "New tab"
             }
           }
         ]
@@ -201,21 +194,22 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "d066ca5c15f520a5",
+  "active": "7cf584d9ac821d48",
   "lastOpenFiles": [
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
-    "gemini-scribe/Scheduled-Tasks/scheduled-tasks-state.json",
+    "0-INBOX/raw-data/Root/བསྟན་འགྱུར D3855 དབུ་མའི་སྙིང་པོའི་ཚིག་ལེའུར་བྱས་པ.docx",
+    "0-INBOX/raw-data/Root",
+    "0-INBOX/raw-data/untitled folder",
+    "0-INBOX/raw-data/commentaries/རྟོག་གེ་འབར་བ་སློབ་དཔོན་ཀྱི་གསུང་ཡིན་མིན་ལ་དཔྱད་པ།_རིས་མེད་དཔེ་མཛོད་ཁང།.pdf",
+    "0-INBOX/raw-data/commentaries/བསྟན་འགྱུར D3856 དབུ་མའི་སྙིང་པོའི་འགྲེལ་པ་རྟོག་གེ་འབར་བ.docx",
+    "0-INBOX/raw-data/commentaries/E5D29E4E དབུ་མའི་སྙིང་པོའི་འགྲེལ་པ་རྟོག་གེ་འབར་བ།-7.docx",
+    "0-INBOX/raw-data/commentaries/E5D29E4E དབུ་མའི་སྙིང་པོའི་འགྲེལ་པ་རྟོག་གེ་འབར་བ།-6.docx",
+    "0-INBOX/raw-data/commentaries/E5D29E4E དབུ་མའི་སྙིང་པོའི་འགྲེལ་པ་རྟོག་གེ་འབར་བ།-5.docx",
+    "0-INBOX/raw-data/commentaries/E5D29E4E དབུ་མའི་སྙིང་པོའི་འགྲེལ་པ་རྟོག་གེ་འབར་བ།-4.docx",
+    "0-INBOX/raw-data/commentaries/E5D29E4E དབུ་མའི་སྙིང་པོའི་འགྲེལ་པ་རྟོག་གེ་འབར་བ།-2.docx",
+    "0-INBOX/raw-data/commentaries/E5D29E4E དབུ་མའི་སྙིང་པོའི་འགྲེལ་པ་རྟོག་གེ་འབར་བ།-1.docx",
+    "README.md",
     "gemini-scribe/Prompts/example-expert.md",
-    "gemini-scribe/Scheduled-Tasks",
-    "gemini-scribe/Prompts",
-    "gemini-scribe",
     "CLAUDE.md",
-    "4-SYSTEM/Skills/json-to-commentary/scripts/converters/__pycache__/tipitaka_org_atthakatha.cpython-310.pyc",
-    "4-SYSTEM/Skills/json-to-commentary/scripts/converters/tipitaka_org_atthakatha.py",
-    "4-SYSTEM/Skills/json-to-commentary/scripts/converters/__pycache__",
     "4-SYSTEM/Skills/epub-to-markdown/converters/README.md",
     "4-SYSTEM/Skills/verse-context/SKILL.md",
     "4-SYSTEM/Skills/vault-audit/SKILL.md",
@@ -237,7 +231,6 @@
     "4-SYSTEM/Skills/format-commentary/SKILL.md",
     "4-SYSTEM/Skills/format-root-text/SKILL.md",
     "4-SYSTEM/Skills/epub-to-markdown/SKILL.md",
-    "4-SYSTEM/Skills/create-skill/SKILL.md",
-    "4-SYSTEM/Skills/commentary-frontmatter/SKILL.md"
+    "4-SYSTEM/Skills/create-skill/SKILL.md"
   ]
 }

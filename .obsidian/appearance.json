@@ -2,5 +2,6 @@
   "enabledCssSnippets": [
     "footnote-kinds"
   ],
-  "showRibbon": true
+  "showRibbon": true,
+  "textFontFamily": "Monlam Uni OuChan2"
 }
